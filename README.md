@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Привет, я [Ваше Имя]! 
 
-<!--
-**Silhouette-69/Silhouette-69** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Добро пожаловать на мою страницу GitHub!
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Мой стек технологий и инструменты
+
+### 🐍 Python Разработка
+```python
+print("Hello, World!")
+
+🛠️ Git & GitHub
+💻 VS Code / PyCharm
+🐳 Docker
+☁️ AWS / Google Cloud
+📊 Jupyter Notebook
+
+📁 SQL (PostgreSQL, MySQL)
+📄 NoSQL (MongoDB)
